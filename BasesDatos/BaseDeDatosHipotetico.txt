@@ -1,0 +1,1 @@
+En esta carpeta se agregan los dos excel que se necesitan unir para crear una base de datos

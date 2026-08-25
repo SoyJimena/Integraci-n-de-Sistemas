@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "APICLIENTE.Controllers.ExcelController",
+    "Method": "LeerArchivosYRelacionar",
+    "RelativePath": "api/Excel/leer",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
